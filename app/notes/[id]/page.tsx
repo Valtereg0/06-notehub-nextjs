@@ -1,7 +1,7 @@
 import { QueryClient, dehydrate, HydrationBoundary } from "@tanstack/react-query";
 import { fetchNoteById } from "@/lib/api";
-import NoteDetailsClient from "./NoteDetailsClient";
-import css from "./NoteDetailsClient.module.css";
+import NoteDetailsClient from "./NoteDetails.client";
+import css from "./NoteDetails.client.module.css";
 
 export default async function NoteDetailsPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
